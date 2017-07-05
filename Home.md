@@ -3,7 +3,7 @@ Esta aplicación pretende ser una aplicación Spring MVC para ser usada como bas
 La configuración que se incluirá es la siguiente:
 
 * Configuración Java
-* Construcción con gradle
+* Construcción con gradle, multiproyectos
 * Spring Security
 * Implementación de Groovy
 * Testing con Spock
